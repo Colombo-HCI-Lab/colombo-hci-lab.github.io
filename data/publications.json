@@ -1,0 +1,20 @@
+{
+  "publications": [
+    {
+      "year": "2026",
+      "title": "Deepfakes in the Global South: Understanding Stakeholder Perceptions, Harms, and Governance Challenges in Sri Lanka, India, and Bangladesh",
+      "authors": "Dilrukshi Gamage, Dilki Sewwandi, Shreeti Shubham, Sumaia Arefin, Dilaxshini Dunstan, Kartik Joshi, Rashmi Gunawardana",
+      "venue": "Journal of Online Trust and Safety 2026",
+      "pdf": "/publications/JOTS2026.pdf",
+      "doi": "https://doi.org/10.54501/jots.v3i3.319"
+    },
+    {
+      "year": "2025",
+      "title": "Labeling Synthetic Content: User Perceptions of Warning Label Designs for AI-Generated Content on Social Media",
+      "authors": "Dilrukshi Gamage, Dilki Sewwandi, Min Zhang, Arosha K. Bandara",
+      "venue": "ACM CHI 2025",
+      "pdf": "/publications/CHI2025.pdf",
+      "doi": "https://dl.acm.org/doi/full/10.1145/3706598.3713171"
+    }
+  ]
+}

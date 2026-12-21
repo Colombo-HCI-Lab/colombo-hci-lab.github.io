@@ -1,0 +1,51 @@
+{
+  "bannerDescription": "We are the Human-Computer Interaction research lab at the University of Colombo School of Computing (UCSC), Sri Lanka. We study the social implications of AI — deepfakes, synthetic media, and trust & safety — and design human-centered technologies that improve everyday life in the Global South and beyond.",
+  "projects": [
+    {
+      "image": "/images/project1.png",
+      "title": "Deepfake Literacy",
+      "link": "/Research/#topic-1",
+      "researchers": "Dr. Dilrukshi Gamage, Dilki Sewwandi, Dilaxshini Dunstan"
+    },
+    {
+      "image": "/images/project2.jpeg",
+      "title": "Cognitive-Aware Interfaces",
+      "link": "/Research/#topic-2",
+      "researchers": "Samudi Perera"
+    },
+    {
+      "image": "/images/project3.png",
+      "title": "AI Explainability",
+      "link": "/Research/#topic-3",
+      "researchers": "Nirasha Nelki"
+    },
+    {
+      "image": "/images/project4.png",
+      "title": "AI-Driven Development",
+      "link": "/Research/#topic-4",
+      "researchers": "Nipun Bhathiya"
+    }
+  ],
+  "news": [
+    {
+      "date": "Aug 2025",
+      "heading": "New RAs Shreeti, Sumaia, and Irfan join the lab",
+      "link": "/Team/"
+    },
+    {
+      "date": "Apr 2025",
+      "heading": "Dr. Dilrukshi and Dilki presented our research at CHI 2025 in Yokohama, Japan",
+      "link": "https://www.linkedin.com/posts/dilrukshigamage_chi2025-srilanka-activity-7322836561220272131-bkvb?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAsCg4UBgcERMrhDSvFPeF45iiGB-7soQ6o"
+    },
+    {
+      "date": "Apr 2025",
+      "heading": "New RAs Dilki and Dilaxshini join the lab",
+      "link": "/Team/"
+    },
+    {
+      "date": "Dec 2024",
+      "heading": "Dr. Dilrukshi was awarded the prestigious Google Academic Research Award",
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7251431450653175808/"
+    }
+  ]
+}

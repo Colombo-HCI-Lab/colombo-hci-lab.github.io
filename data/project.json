@@ -1,0 +1,33 @@
+{
+  "bannerDescription": "Our research explores how people understand, trust, and interact with AI-mediated technologies — from deepfake literacy to cognitive-aware and explainable interfaces.",
+  "projects": [
+    {
+      "id": "topic-1",
+      "name": "Deepfake Literacy Intervention",
+      "description": "Educating the public to recognize and respond to deepfake media. Funded by a Google Academic Research Award, this project explores strategies for identifying AI-generated misinformation on social media and builds interventions that improve deepfake literacy across the Global South.",
+      "researchers": ["Dr. Dilrukshi Gamage", "Dilki Sewwandi", "Dilaxshini Dunstan"],
+      "image": "/images/project1.png"
+    },
+    {
+      "id": "topic-2",
+      "name": "Enhancing Adaptive User Interfaces through Real-Time Cognitive Load Detection",
+      "description": "This research explores how Adaptive User Interfaces (AUIs) can be improved by integrating real-time cognitive load assessment to optimize user experience, reduce mental effort, and boost interaction quality. It focuses on detecting users' mental workload and dynamically adjusting interface elements — like layout and navigation — non-intrusively, making systems more intuitive and user-centered.",
+      "researchers": ["Samudi Perera"],
+      "image": "/images/project2.jpeg"
+    },
+    {
+      "id": "topic-3",
+      "name": "Explainable Abstractive Text Summarization Using Transformer and LSTM Architectures",
+      "description": "This research creates LSTM-based and transformer-based explainable text summarization models and conducts a comparative analysis across metrics such as explanation quality, summary quality, and computational cost.",
+      "researchers": ["Nirasha Nelki"],
+      "image": "/images/project3.png"
+    },
+    {
+      "id": "topic-4",
+      "name": "Designing a New AI-Integrated Development Methodology for Enhanced Efficiency",
+      "description": "This research introduces a software development methodology that integrates AI agents across all phases — planning, coding, testing, and maintenance — to improve team productivity, reduce delivery time, and enhance code quality. The framework is adaptable to different project types and team sizes, positioning AI as an active collaborator in modern development practice.",
+      "researchers": ["Nipun Bhathiya"],
+      "image": "/images/project4.png"
+    }
+  ]
+}
