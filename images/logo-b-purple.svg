@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 35 400 130" role="img" aria-label="Colombo HCI Lab">
+  <!-- dot grid -->
+  <g fill="#4b2178">
+    <circle cx="40" cy="64" r="14"/>
+    <circle cx="112" cy="64" r="14"/>
+    <circle cx="40" cy="100" r="14"/>
+    <circle cx="76" cy="100" r="14"/>
+    <circle cx="112" cy="100" r="14"/>
+    <circle cx="40" cy="136" r="14"/>
+    <circle cx="112" cy="136" r="14"/>
+  </g>
+  <g fill="#ddd3ea">
+    <circle cx="76" cy="64" r="14"/>
+    <circle cx="76" cy="136" r="14"/>
+  </g>
+  <!-- lab name -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#141414">
+    <text x="200" y="92" font-size="30" font-weight="500" letter-spacing="6">COLOMBO</text>
+    <text x="197" y="148" font-size="56" font-weight="800">HCI Lab</text>
+  </g>
+</svg>

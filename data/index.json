@@ -1,52 +1,51 @@
 {
-  "bannerDescription": "The Colombo HCI lab at University of  Colombo School of Computing. We are working on exciting research in Human -Computer Interaction. By focusing on user needs, testing new ways to interact with technology, and ensuring our designs are practical, we aim to create technologies that improve everyday life.",
-"projects": [
+  "bannerDescription": "We are the Human-Computer Interaction research lab at the University of Colombo School of Computing (UCSC), Sri Lanka. We study the social implications of AI — deepfakes, synthetic media, and trust & safety — and design human-centered technologies that improve everyday life in the Global South and beyond.",
+  "projects": [
     {
       "image": "/images/project1.png",
       "title": "Deepfake Literacy",
-      "link": "/Research/index.html#topic-1",
-      "researchers": "Dr.Dilrukshi Gamage, Ms. Dilki Sewwandi, Ms. Dilaxshini Dunstan"
+      "link": "/Research/#topic-1",
+      "researchers": "Dr. Dilrukshi Gamage, Dilki Sewwandi, Dilaxshini Dunstan"
     },
     {
       "image": "/images/project2.jpeg",
-      "title": "Cognitive Aware Interfaces",
-      "link": "/Research/index.html#topic-2",
-      "researchers": "Ms. Samudi Perera"
+      "title": "Cognitive-Aware Interfaces",
+      "link": "/Research/#topic-2",
+      "researchers": "Samudi Perera"
     },
     {
       "image": "/images/project3.png",
       "title": "AI Explainability",
-      "link": "/Research/index.html#topic-3",
-      "researchers": "Ms. Nirasha Nelki"
+      "link": "/Research/#topic-3",
+      "researchers": "Nirasha Nelki"
     },
     {
       "image": "/images/project4.png",
       "title": "AI-Driven Development",
-      "link": "/Research/index.html#topic-4",
-      "researchers": "Mr. Nipun Bhathiya"
+      "link": "/Research/#topic-4",
+      "researchers": "Nipun Bhathiya"
     }
-
   ],
   "news": [
     {
-      "date": "August 2025",
-      "heading": "New RA's Shreeti, Sumaiya, and Irfan join the lab",
-      "link": "https://colombo-hci-lab.github.io/Team/"
+      "date": "Aug 2025",
+      "heading": "New RAs Shreeti, Sumaia, and Irfan join the lab",
+      "link": "/Team/"
     },
     {
-      "date": "April 2025",
-      "heading": "Dr. Dilrukshi and Dilki presented our research at CHI2025 in Yokohama,Japan",
+      "date": "Apr 2025",
+      "heading": "Dr. Dilrukshi and Dilki presented our research at CHI 2025 in Yokohama, Japan",
       "link": "https://www.linkedin.com/posts/dilrukshigamage_chi2025-srilanka-activity-7322836561220272131-bkvb?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAsCg4UBgcERMrhDSvFPeF45iiGB-7soQ6o"
     },
     {
-      "date": "April 2025",
-      "heading": "New RA's Dilki and Dilaxshini join the lab",
-      "link": "https://colombo-hci-lab.github.io/Team/"
+      "date": "Apr 2025",
+      "heading": "New RAs Dilki and Dilaxshini join the lab",
+      "link": "/Team/"
     },
     {
       "date": "Dec 2024",
-      "heading": "Dr. Dilrukshi was awarded the presigious Google Acedemic Research Award",
+      "heading": "Dr. Dilrukshi was awarded the prestigious Google Academic Research Award",
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7251431450653175808/"
-    }   
+    }
   ]
 }

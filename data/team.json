@@ -1,25 +1,174 @@
 {
-  "bannerDescription": "We are excited to introduce our team with you and happy to hear from motivated and passionate students and researchers who want to join and collaborate with us!",
-  "director": {
-    "name": "Dr.D.A.S.Atukorale",
-    "photo": "/images/director.jpg",
-    "linkedin": "https://www.linkedin.com/in/johndoe",
-    "email": "mailto:aja@ucsc.cmb.ac.lk"
-  },
-  "supervisor": {
+  "bannerDescription": "We are excited to introduce our team — and always happy to hear from motivated students and researchers who want to join and collaborate with us!",
+  "lead": {
     "name": "Dr. Dilrukshi Gamage",
+    "role": "PI · Senior Lecturer, UCSC",
     "photo": "/images/supervisor.jpg",
     "linkedin": "https://www.linkedin.com/in/dilrukshigamage/",
     "email": "mailto:dilrukshi.gamage@gmail.com",
-     "github": "https://github.com/icelearn"
-   },
-  "researchAssistants": [
+    "web": "https://www.dilrukshigamage.org/"
+  },
+  "director": {
+    "name": "Dr. D. A. S. Atukorale",
+    "role": "Director",
+    "photo": "/images/director.jpg",
+    "email": "mailto:aja@ucsc.cmb.ac.lk"
+  },
+  "currentmembers": [
     {
       "name": "Dilki Sewwandi",
+      "role": "RA",
       "photo": "/images/RA_1.png",
       "linkedin": "https://www.linkedin.com/in/dilki-sewwandi",
       "email": "mailto:dsewwandi2001@gmail.com",
       "github": "https://github.com/dilkiSewwandi"
+    },
+    {
+      "name": "Oshan Mudannayake",
+      "role": "RA",
+      "photo": "/images/oshan.jpg",
+      "linkedin": "https://www.linkedin.com/in/ivantha/",
+      "email": "mailto:oshan.ivantha@gmail.com",
+      "github": "https://github.com/ivantha"
+    },
+    {
+      "name": "Sandesh",
+      "role": "RA",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/ivantha/",
+      "email": "mailto:oshan.ivantha@gmail.com",
+      "github": "https://github.com/ivantha"
+    },
+    {
+      "name": "Isuru nanayakkara",
+      "role": "RA",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in//",
+      "email": "mailto:",
+      "github": "https://github.com/"
+    },
+    {
+      "name": "Irumi Theekshana",
+      "role": "RA",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/ivantha/",
+      "email": "mailto:oshan.ivantha@gmail.com",
+      "github": "https://github.com/ivantha"
+    },
+    {
+      "name": "Dhananjaya Mudalige",
+      "role": "Research Intern",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/ivantha/",
+      "email": "mailto:oshan.ivantha@gmail.com",
+      "github": "https://github.com/ivantha"
+    },
+    {
+      "name": "Geemal Fernando",
+      "role": "RA",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/ivantha/",
+      "email": "mailto:oshan.ivantha@gmail.com",
+      "github": "https://github.com/ivantha"
+    }
+  ],
+  "fourthYears": [
+    {
+      "name": "Dulmini",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "Eraji",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "Uma",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "tharindi",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "Kasunshya",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "Samudi Perera",
+      "photo": "/images/samudi_image.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "Nipun Bhathiya",
+      "photo": "/images/4_nipun.jpg",
+      "linkedin": "https://www.linkedin.com/in/nipunbhathiya/",
+      "email": "mailto:nipunbathiya1256@outlook.com",
+      "github": "https://github.com/NightHawkNB"
+    },
+    {
+      "name": "Nirasha Nelki",
+      "photo": "/images/nirasha_img.jpeg",
+      "linkedin": "https://www.linkedin.com/in/nirasha-nelki-84b1b421b/",
+      "email": "mailto:nirashanelki@gmail.com",
+      "github": "https://github.com/nirasha-nelki"
+    }
+  ],
+  "volunteers": [
+    
+  ],
+  "collaborators": [
+    {
+      "name": "Prof. Ysh Raj Shrestha",
+      "role": "__",
+      "photo": "/images/default.jpg",
+      "linkedin": "",
+      "email": "mailto:"
+    },
+    {
+      "name": "Prof. Savindu Herath",
+      "role": "__",
+      "photo": "/images/default.jpg",
+      "linkedin": "",
+      "email": "mailto:"
+    },
+    {
+      "name": "Prof. Arosha K. Bandara",
+      "role": "The Open University, UK",
+      "photo": "/images/AroshaBandara.jpeg",
+      "linkedin": "https://www.linkedin.com/in/akbandara",
+      "email": "mailto:arosha.bandara@open.ac.uk"
+    },
+    {
+      "name": "Dr. Min Zhang",
+      "role": "The Open University, UK",
+      "photo": "/images/Min.jpeg",
+      "linkedin": "https://www.linkedin.com/in/avaminzhang",
+      "email": "mailto:min.zhang@open.ac.uk"
+    }
+  ],
+  "pastmembers": [
+    {
+      "name": "Itba Malhat",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/muhammad-irfan445",
+      "github": "https://github.com/muhammadirfan048"
     },
     {
       "name": "Dilaxshini Dunstan",
@@ -29,11 +178,24 @@
       "github": "https://github.com/dilaxshini-dunstan"
     },
     {
+      "name": "Rashmi Gunawardana",
+      "photo": "/images/Rashmi.png",
+      "linkedin": "https://www.linkedin.com/in/rashmi-gunawardana1",
+      "email": "mailto:nirashagunawardana9@gmail.com",
+      "github": "https://github.com/RashmiNirasha"
+    },
+    {
+      "name": "Kartik Joshi",
+      "photo": "/images/Kartik.jpg",
+      "linkedin": "https://www.linkedin.com/in/kartik-joshi9",
+      "email": "mailto:kartik.joshi@iiitb.ac.in",
+      "github": "https://github.com/kartix-design"
+    },
+    {
       "name": "Shreeti Shubham",
       "photo": "/images/shreeti.jpg",
       "linkedin": "https://www.linkedin.com/in/shreeti-s-1399051ab",
-      "email": "mailto:shubhamshreeti67@gmail.com",
-      "github": "#"
+      "email": "mailto:shubhamshreeti67@gmail.com"
     },
     {
       "name": "Sumaia Arefin Ritu",
@@ -43,71 +205,10 @@
       "github": "https://github.com/sumaia-arefin"
     },
     {
-      "name": "Muhammad Irfan ",
+      "name": "Muhammad Irfan",
       "photo": "/images/irfan.jpg",
       "linkedin": "https://www.linkedin.com/in/muhammad-irfan445",
-      "email": "mailto:shubhamshreeti67@gmail.com",
       "github": "https://github.com/muhammadirfan048"
-    }
-    
-  ],
-  "fourthYears": [
-    {
-      "name": "Samudi Perera",
-      "photo": "/images/samudi_image.jpg",
-      "linkedin": "https://www.linkedin.com/in/samudi-perera",
-      "email": "mailto:samudiperera125@gmail.com",
-      "github": "https://github.com/samudiperera09"
-    },{
-      "name": "Nipun Bhathiya",
-      "photo": "/images/4_nipun.jpg",
-      "linkedin": "https://www.linkedin.com/in/nipunbhathiya/",
-      "email": "mailto:nipunbathiya1256@outlook.com",
-      "github": "https://github.com/NightHawkNB"
-    },{
-      "name": "Nirasha Nelki",
-      "photo": "/images/nirasha_img.jpeg",
-      "linkedin": "https://www.linkedin.com/in/nirasha-nelki-84b1b421b/",
-      "email": "mailto:nirashanelki@gmail.com",
-      "github": "https://github.com/nirasha-nelki"
-    }
-    ],
-      
-      "volunteers": [
-    {
-      "name": "Rashmi Gunawardana",
-      "photo": "/images/Rashmi.png",
-      "linkedin": "https://www.linkedin.com/in/rashmi-gunawardana1",
-      "email": "mailto:nirashagunawardana9@gmail.com",
-      "github": "https://github.com/RashmiNirasha"
-    },
-    {
-      "name": "Oshan Mudannayake",
-      "photo": "/images/oshan.jpg",
-      "linkedin": "https://www.linkedin.com/in/ivantha/",
-      "email": "mailto:oshan.ivantha@gmail.com",
-      "github": "https://github.com/ivantha"
-    },
-    {
-      "name": "Kartik Joshi",
-      "photo": "/images/Kartik.jpg",
-      "linkedin": "https://www.linkedin.com/in/kartik-joshi9",
-      "email": "mailto:kartik.joshi@iiitb.ac.in",
-      "github": "https://github.com/kartix-design"
-    }
-  ],
-  "collaborators": [
-    {
-      "name": "Prof.Arosha K. Bandara",
-      "photo": "/images/AroshaBandara.jpeg",
-      "linkedin": "https://www.inkedin.com/in/akbandara",
-      "email": "mailto:arosha.bandara@open.ac.uk"
-    },
-    {
-      "name": "Dr.Min Zhang",
-      "photo": "/images/Min.jpeg",
-      "linkedin": "https://www.linkedin.com/in/avaminzhang",
-      "email": "mailto:min.zhang@open.ac.uk"
     }
   ]
 }

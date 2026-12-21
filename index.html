@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Colombo HCI Lab — University of Colombo School of Computing</title>
-  <meta name="description" content="Human-Computer Interaction research lab at UCSC, Sri Lanka. Deepfakes, AI trust and safety, and human-centered design." />
+  <meta name="description"
+    content="Human-Computer Interaction research lab at UCSC, Sri Lanka. Deepfakes, AI trust and safety, and human-centered design." />
   <link rel="icon" href="/images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,39 +14,83 @@
   <link rel="stylesheet" href="/css/style.css" />
   <script src="/js/main.js" defer></script>
 </head>
+
 <body data-page="home">
   <main>
-    <section class="hero">
-      <div class="container">
-        <span class="kicker">Human-Computer Interaction &middot; UCSC</span>
-        <h1>Designing trustworthy technology for people</h1>
-        <p id="bannerDescription"></p>
-        <div class="actions">
-          <a class="btn btn-primary" href="/Research/">Explore our research</a>
-          <a class="btn btn-ghost" href="/Contact/">Join the lab</a>
+    <section class="hero lab">
+      <div class="container hero-split">
+        <div style="text-align:center">
+          <img src="/images/logo-b-purple.svg" alt="Colombo HCI Lab logo"
+            style="margin:0 auto; width:100%; max-width:480px">
+          <p style="margin-top:14px; font-size:1.2rem; font-weight:700; color: #4b2178">
+            Helping people trust wisely in the age of AI.
+          </p>
+        </div>
+        <div>
+          <p class="lead">The <strong>Colombo HCI Lab</strong> is a Human-Computer Interaction research group at the
+            <strong>University of Colombo School of Computing</strong>.
+          </p>
+          <p>We study how AI shapes people and society, from deepfakes and AI-generated misinformation to trust and
+            safety. As an
+            interdisciplinary team, we design tools and interventions that help people judge what they see, with a
+            mission to
+            strengthen AI literacy across South Asia.</p>
+          <a class="hero-link" href="/Research/">Check out our latest research →</a>
         </div>
       </div>
     </section>
 
     <section class="block">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">Research</span>
-          <h2>What we're working on</h2>
+        <div class="section-head lined">
+          <h2>News</h2>
+        </div>
+        <ul class="news-list" id="newsList" tabindex="0" aria-label="Lab news"></ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container">
+        <div class="section-head lined">
+          <h2>Publications</h2>
+        </div>
+        <ul class="news-list" id="homePubs"></ul>
+        <p><a href="/publications/">See all publications →</a></p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container">
+        <div class="section-head lined">
+          <h2>Research Projects</h2>
         </div>
         <div class="grid cols-4" id="projectsGrid"></div>
       </div>
     </section>
 
-    <section class="block alt">
+    <section class="block">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">News</span>
-          <h2>Latest from the lab</h2>
+        <div class="section-head lined">
+          <h2>Join us</h2>
         </div>
-        <ul class="news-list" id="newsList"></ul>
+        <p>Interested in HCI research? <a href="/Contact/">Get in touch →</a></p>
       </div>
     </section>
   </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const data = await loadJSON("/data/publications.json");
+      document.getElementById("homePubs").innerHTML = data.publications.slice(0, 3).map(p => `
+        <li class="news-item">
+          <span class="news-date">${esc(p.year)}</span>
+          <div>
+            <h3 style="color:#4b2178">${esc(p.venue)}</h3>
+            <h3><a href="${esc(p.doi || p.pdf)}">${esc(p.title)}</a></h3>
+          </div>
+        </li>`).join("");
+    });
+  </script>
 </body>
+
 </html>
