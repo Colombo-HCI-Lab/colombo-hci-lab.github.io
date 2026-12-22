@@ -1,7 +1,6 @@
 /* ==========================================================
    Colombo HCI Lab — shared layout + data-driven rendering
-   Content lives in /data/*.json — edit those files to update
-   the site; no HTML changes needed for routine updates.
+   Content lives in /data/*.json — edit those files to update the site; no HTML changes needed for routine updates.
    ========================================================== */
 
 const NAV_LINKS = [
@@ -13,8 +12,13 @@ const NAV_LINKS = [
 ];
 
 function esc(s) {
-  return String(s ?? "").replace(/[&<>"']/g, (c) =>
-    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  return String(s ?? "").replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ],
+  );
 }
 
 /* ---------- Header & footer ---------- */
@@ -31,8 +35,9 @@ function renderLayout() {
       <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
       <nav aria-label="Main navigation">
         <ul class="nav-menu" id="mainNav">
-          ${NAV_LINKS.map((l) =>
-            `<li><a href="${l.href}" class="${l.key === page ? "active" : ""}">${l.label}</a></li>`
+          ${NAV_LINKS.map(
+            (l) =>
+              `<li><a href="${l.href}" class="${l.key === page ? "active" : ""}">${l.label}</a></li>`,
           ).join("")}
         </ul>
       </nav>
@@ -74,11 +79,19 @@ async function loadJSON(path) {
 
 function personCard(p, role = "") {
   const links = [
-    p.web ? `<a href="${esc(p.web)}" target="_blank" rel="noopener">Web</a>` : "",
-    p.linkedin ? `<a href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` : "",
-    p.github ? `<a href="${esc(p.github)}" target="_blank" rel="noopener">GitHub</a>` : "",
+    p.web
+      ? `<a href="${esc(p.web)}" target="_blank" rel="noopener">Web</a>`
+      : "",
+    p.linkedin
+      ? `<a href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`
+      : "",
+    p.github
+      ? `<a href="${esc(p.github)}" target="_blank" rel="noopener">GitHub</a>`
+      : "",
     p.email ? `<a href="${esc(p.email)}">Email</a>` : "",
-  ].filter(Boolean).join("");
+  ]
+    .filter(Boolean)
+    .join("");
   return `
     <article class="person">
       <img src="${esc(p.photo || "/images/default.jpg")}" alt="Portrait of ${esc(p.name)}" loading="lazy" />
@@ -94,11 +107,14 @@ function personCard(p, role = "") {
 async function renderHome() {
   const data = await loadJSON("/data/index.json");
   const banner = document.getElementById("bannerDescription");
-  if (banner && data.bannerDescription) banner.textContent = data.bannerDescription;
+  if (banner && data.bannerDescription)
+    banner.textContent = data.bannerDescription;
 
   const projects = document.getElementById("projectsGrid");
   if (projects) {
-    projects.innerHTML = data.projects.map((p) => `
+    projects.innerHTML = data.projects
+      .map(
+        (p) => `
       <article class="card">
         <img class="thumb" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" />
         <div class="card-body">
@@ -106,51 +122,88 @@ async function renderHome() {
           <p class="meta">${esc(p.researchers)}</p>
           <a class="card-link" href="${esc(p.link)}">Learn more &rarr;</a>
         </div>
-      </article>`).join("");
+      </article>`,
+      )
+      .join("");
   }
 
   const news = document.getElementById("newsList");
   if (news) {
-    news.innerHTML = data.news.map((n) => `
+    news.innerHTML = data.news
+      .map(
+        (n) => `
       <li class="news-item">
         <span class="news-date">${esc(n.date)}</span>
         <h3>${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}>${esc(n.heading)}</a>` : esc(n.heading)}</h3>
-      </li>`).join("");
+      </li>`,
+      )
+      .join("");
   }
 }
 
 async function renderResearch() {
   const data = await loadJSON("/data/project.json");
   const banner = document.getElementById("bannerDescription");
-  if (banner && data.bannerDescription) banner.textContent = data.bannerDescription;
+  if (banner && data.bannerDescription)
+    banner.textContent = data.bannerDescription;
 
   const wrap = document.getElementById("projectsDetail");
   if (wrap) {
-    wrap.innerHTML = data.projects.map((p) => `
-      <article class="project-row" id="${esc(p.id)}">
+    wrap.innerHTML = [...data.projects]
+      .reverse()
+      .map(
+        (p) => `
+      <article class="project-row" id="${esc(p.id || p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-"))}">
         <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
         <div>
           <h3>${esc(p.name)}</h3>
           <p>${esc(p.description)}</p>
+          ${p.progress ? `<ul class="progress">${p.progress.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+          ${
+            p.website || p.Tool
+              ? `<p class="project-links">${[
+                  ["Website", p.website],
+                  ["Tool", p.Tool],
+                ]
+                  .filter(([, url]) => url)
+                  .map(
+                    ([label, url]) =>
+                      `<a href="${esc(url)}" target="_blank" rel="noopener">${label} &rarr;</a>`,
+                  )
+                  .join("")}</p>`
+              : ""
+          }
           <p class="researchers"><strong>Researchers:</strong> ${p.researchers.map(esc).join(", ")}</p>
         </div>
-      </article>`).join("");
+      </article>`,
+      )
+      .join("");
+
+    // Rows are added after the page loads, so jump to the linked one now
+    const target = document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView();
   }
 }
 
 async function renderPublications() {
   const data = await loadJSON("/data/publications.json");
   const banner = document.getElementById("bannerDescription");
-  if (banner && data.bannerDescription) banner.textContent = data.bannerDescription;
+  if (banner && data.bannerDescription)
+    banner.textContent = data.bannerDescription;
   const scholar = document.getElementById("scholarLink");
   if (scholar && data.scholarLink) scholar.href = data.scholarLink;
 
   const wrap = document.getElementById("pubList");
   if (!wrap) return;
   const years = [...new Set(data.publications.map((p) => p.year))];
-  wrap.innerHTML = years.map((y) => `
+  wrap.innerHTML = years
+    .map(
+      (y) => `
     <h2 class="pub-year">${esc(y)}</h2>
-    ${data.publications.filter((p) => p.year === y).map((p) => `
+    ${data.publications
+      .filter((p) => p.year === y)
+      .map(
+        (p) => `
       <article class="pub-item">
         <h3>${esc(p.title)}</h3>
         <div class="authors">${esc(p.authors)}</div>
@@ -161,13 +214,18 @@ async function renderPublications() {
           ${p.pdf ? `<a href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF</a>` : ""}
           ${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI / Web</a>` : ""}
         </div>
-      </article>`).join("")}`).join("");
+      </article>`,
+      )
+      .join("")}`,
+    )
+    .join("");
 }
 
 async function renderTeam() {
   const data = await loadJSON("/data/team.json");
   const banner = document.getElementById("bannerDescription");
-  if (banner && data.bannerDescription) banner.textContent = data.bannerDescription;
+  if (banner && data.bannerDescription)
+    banner.textContent = data.bannerDescription;
 
   const lead = document.getElementById("leadCard");
   if (lead && data.lead) {
@@ -206,7 +264,8 @@ async function renderTeam() {
 async function renderContact() {
   const data = await loadJSON("/data/contact.json");
   const banner = document.getElementById("bannerDescription");
-  if (banner && data.bannerDescription) banner.textContent = data.bannerDescription;
+  if (banner && data.bannerDescription)
+    banner.textContent = data.bannerDescription;
 }
 
 /* ---------- Boot ---------- */

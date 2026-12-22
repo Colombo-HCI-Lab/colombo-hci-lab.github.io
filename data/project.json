@@ -1,22 +1,14 @@
 {
-  "bannerDescription": "Our research explores how people understand, trust, and interact with AI-mediated technologies — from deepfake literacy to cognitive-aware and explainable interfaces.",
   "projects": [
     {
-      "id": "topic-1",
-      "name": "Deepfake Literacy Intervention",
-      "description": "Educating the public to recognize and respond to deepfake media. Funded by a Google Academic Research Award, this project explores strategies for identifying AI-generated misinformation on social media and builds interventions that improve deepfake literacy across the Global South.",
-      "researchers": ["Dr. Dilrukshi Gamage", "Dilki Sewwandi", "Dilaxshini Dunstan"],
-      "image": "/images/project1.png"
+      "id": "topic-6",
+      "name": "Designing a New AI-Integrated Development Methodology for Enhanced Efficiency",
+      "description": "This research introduces a software development methodology that integrates AI agents across all phases — planning, coding, testing, and maintenance — to improve team productivity, reduce delivery time, and enhance code quality. The framework is adaptable to different project types and team sizes, positioning AI as an active collaborator in modern development practice.",
+      "researchers": ["Nipun Bhathiya"],
+      "image": "/images/project4.png"
     },
     {
-      "id": "topic-2",
-      "name": "Enhancing Adaptive User Interfaces through Real-Time Cognitive Load Detection",
-      "description": "This research explores how Adaptive User Interfaces (AUIs) can be improved by integrating real-time cognitive load assessment to optimize user experience, reduce mental effort, and boost interaction quality. It focuses on detecting users' mental workload and dynamically adjusting interface elements — like layout and navigation — non-intrusively, making systems more intuitive and user-centered.",
-      "researchers": ["Samudi Perera"],
-      "image": "/images/project2.jpeg"
-    },
-    {
-      "id": "topic-3",
+      "id": "topic-5",
       "name": "Explainable Abstractive Text Summarization Using Transformer and LSTM Architectures",
       "description": "This research creates LSTM-based and transformer-based explainable text summarization models and conducts a comparative analysis across metrics such as explanation quality, summary quality, and computational cost.",
       "researchers": ["Nirasha Nelki"],
@@ -24,10 +16,63 @@
     },
     {
       "id": "topic-4",
-      "name": "Designing a New AI-Integrated Development Methodology for Enhanced Efficiency",
-      "description": "This research introduces a software development methodology that integrates AI agents across all phases — planning, coding, testing, and maintenance — to improve team productivity, reduce delivery time, and enhance code quality. The framework is adaptable to different project types and team sizes, positioning AI as an active collaborator in modern development practice.",
-      "researchers": ["Nipun Bhathiya"],
-      "image": "/images/project4.png"
+      "name": "Enhancing Adaptive User Interfaces through Real-Time Cognitive Load Detection",
+      "description": "This research explores how Adaptive User Interfaces (AUIs) can be improved by integrating real-time cognitive load assessment to optimize user experience, reduce mental effort, and boost interaction quality. It focuses on detecting users' mental workload and dynamically adjusting interface elements — like layout and navigation — non-intrusively, making systems more intuitive and user-centered.",
+      "researchers": ["Samudi Perera"],
+      "image": "/images/project2.jpeg"
+    },
+    {
+      "id": "topic-3",
+      "name": "Deepfake.Help - A Deepfake Literacy Intervention for South Asia",
+      "website": "https://deepfakehelp.org/",
+      "description": "Educating the public to recognize and respond to deepfake media. Funded by a Google Academic Research Award, this project explores strategies for identifying AI-generated misinformation on social media and builds interventions that improve deepfake literacy across the Global South.",
+      "progress": [
+        "Manuscript under review"
+      ],
+      "researchers": [
+        "Dilrukshi Gamage",
+        "Dilki Sewwandi",
+        "Oshan Ivantha",
+        "Yi-Chieh Lee"
+      ],
+      "image": "/images/project1.png"
+    },
+    {
+      "id": "topic-2",
+      "name": "Navigating the Synthetic Gaze",
+      "description": "A Microsoft Research collaborative project investigating how people across the Global South perceive, interpret, and interact with AI-generated content on social media. Through a qualitative study spanning Sri Lanka, India, Bangladesh, Nepal, and Pakistan, this research explores how people assess the authenticity and credibility of AI-generated media, make trust decisions, and engage with such content. It also examines how different AI-content provenance and disclosure mechanisms, including platform labels, provenance cards, and fact-checker badges, influence people's perceptions, trust, and sharing decisions.",
+      "progress": [ "Country representatives have run interviews with participants across sites",
+        "Workshop planned: representatives highlight transcripts, build country-level themes, and map them to the research questions"],
+      "researchers": [
+        "Dilrukshi Gamage",
+        "Irumi Theekshana"
+      ],
+      "image": "/images/provenance.jpeg"
+    },
+    {
+      "id": "topic-1",
+      "name": "DeepTrace",
+      "website": "https://deeptrace-landing.vercel.app/#top",
+      "Tool": "https://deepfake-research.org/",
+      "description": "Most deepfake detectors were built and tested on Western faces and English voices. We evaluated 37 detectors on 24 South Asian datasets covering 18 languages to identify where they fall short, and we are now building a South Asian deepfake dataset with people from the region.",
+      "progress": [
+        "391 tests run so far",
+        "Collecting and labelling regional deepfakes through the DeepTrace app",
+        "Manuscript under review: \"One Quarter of the World, Underserved: Deepfake Detection for South Asia\""
+      ],
+      "researchers": [
+        "Dilrukshi Gamage",
+        "Yash Raj Shrestha",
+        "Savindu Herath",
+        "Oshan Ivantha",
+        "Dilki Sewwandi",
+        "Isuru nanayakkara",
+        "Sandesh Kuikel",
+        "Dhananjaya Mudalige",
+        "Geemal Fernando"
+
+      ],
+      "image": "/images/deeptrace.svg"
     }
   ]
 }
