@@ -2,6 +2,14 @@
   "publications": [
     {
       "year": "2026",
+      "title": "Who sees the harm? A moral-foundations comparison of trained human coders and AI evaluators of text-to-image prompts and their outputs",
+      "authors": "Dilrukshi Gamage, Isuru Nanayakkara, Kazutoshi Sasahara",
+      "venue": "Computers in Human Behavior Reports",
+      "pdf": "/publications/CHB2026.pdf",
+      "doi": "https://doi.org/10.1016/j.chbr.2026.101405"
+    },
+    {
+      "year": "2026",
       "title": "Deepfakes in the Global South: Understanding Stakeholder Perceptions, Harms, and Governance Challenges in Sri Lanka, India, and Bangladesh",
       "authors": "Dilrukshi Gamage, Dilki Sewwandi, Shreeti Shubham, Sumaia Arefin, Dilaxshini Dunstan, Kartik Joshi, Rashmi Gunawardana",
       "venue": "Journal of Online Trust and Safety 2026",

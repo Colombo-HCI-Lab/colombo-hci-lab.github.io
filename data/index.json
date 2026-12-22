@@ -1,50 +1,63 @@
 {
-  "bannerDescription": "We are the Human-Computer Interaction research lab at the University of Colombo School of Computing (UCSC), Sri Lanka. We study the social implications of AI — deepfakes, synthetic media, and trust & safety — and design human-centered technologies that improve everyday life in the Global South and beyond.",
-  "projects": [
-    {
-      "image": "/images/project1.png",
-      "title": "Deepfake Literacy",
-      "link": "/Research/#topic-3",
-      "researchers": "Dr. Dilrukshi Gamage, Dilki Sewwandi, Dilaxshini Dunstan"
-    },
-    {
-      "image": "/images/project2.jpeg",
-      "title": "Cognitive-Aware Interfaces",
-      "link": "/Research/#topic-4",
-      "researchers": "Samudi Perera"
-    },
-    {
-      "image": "/images/project3.png",
-      "title": "AI Explainability",
-      "link": "/Research/#topic-5",
-      "researchers": "Nirasha Nelki"
-    },
-    {
-      "image": "/images/project4.png",
-      "title": "AI-Driven Development",
-      "link": "/Research/#topic-6",
-      "researchers": "Nipun Bhathiya"
-    }
-  ],
   "news": [
     {
-      "date": "Aug 2025",
-      "heading": "New RAs Shreeti, Sumaia, and Irfan join the lab",
+      "date": "Dec 2026",
+      "heading": "Eight members of our research team have been selected to participate in the HCI Winter School 2027, a residential HCI learning programme at BRAC University in Bangladesh.",
+      "link": "https://hccs.cse.bracu.ac.bd/hci-winter-school-27"
+    },
+    {
+      "date": "Nov 2026",
+      "heading": "New Research Assistant Geemal joins our team to collaborate on the DeepTrace project.",
+      "link": "/team/"
+    },
+    {
+      "date": "Nov 2026",
+      "heading": "Our proposal, \"<em>From Harm to Redress: Toward a Feminist, Survivor-Centered Deepfake Response System for South Asia</em>,\" has been selected for the inaugural cohort of the FemFirst Research Observatory (FFRO). Research Assistant Irumi presented the work.",
+      "link": "https://lnkd.in/p/dCPX6Ca9"
+    },
+    {
+      "date": "Oct 2026",
+      "heading": "Dr. Dilrukshi and Dilki participated in the Trust and Safety Research Conference at Stanford University and presented the research paper \"<em>Deepfakes in the Global South: Understanding Stakeholder Perceptions, Harms, and Governance Challenges in Sri Lanka, India, and Bangladesh.</em>\"",
+      "link": "https://tip.fsi.stanford.edu/evergreen-trust-and-safety-research-conference"
+    },
+    {
+      "date": "Sep 2026",
+      "heading": "Our paper, \"<em>Deepfakes in the Global South: Understanding Stakeholder Perceptions, Harms, and Governance Challenges in Sri Lanka, India, and Bangladesh.</em>\" was published in a special issue of the Journal of Online Trust and Safety: Digital Intersectionality and Marginalization in the Majority World.",
+      "link": "https://lnkd.in/p/dtCG__cK"
+    },
+    {
+      "date": "Apr 2026",
+      "heading": "Research Assistant Irumi and Research Intern Dhananjaya join our team.",
       "link": "/Team/"
     },
     {
-      "date": "Apr 2025",
-      "heading": "Dr. Dilrukshi and Dilki presented our research at CHI 2025 in Yokohama, Japan",
-      "link": "https://www.linkedin.com/posts/dilrukshigamage_chi2025-srilanka-activity-7322836561220272131-bkvb?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAsCg4UBgcERMrhDSvFPeF45iiGB-7soQ6o"
+      "date": "Aug 2025",
+      "heading": "New Research Assistants Shreeti, Sumaia, and Irfan join our lab.",
+      "link": "/Team/"
+    },
+    {
+      "date": "June 2025",
+      "heading": "Our research proposal was selected for the ICWSM 2025 Global Initiative, where Dr. Dilrukshi and Dilki presented the work and received feedback from the International AAAI Conference on Web and Social Media research community in Copenhagen, Denmark.",
+      "link": "https://lnkd.in/p/dd-VuCNa"
     },
     {
       "date": "Apr 2025",
-      "heading": "New RAs Dilki and Dilaxshini join the lab",
+      "heading": "Dr. Dilrukshi and Dilki presented our research paper, \"<em>Labeling Synthetic Content: User Perceptions of Label Designs for AI-Generated Content on Social Media</em>,\" at CHI 2025 in Yokohama, Japan.",
+      "link": "https://www.linkedin.com/posts/dilrukshigamage_chi2025-srilanka-activity-7322836561220272131-bkvb"
+    },
+    {
+      "date": "March 2025",
+      "heading": "Great news! Our paper \"<em>Labeling Synthetic Content: User Perceptions of Label Designs for AI-Generated Content on Social Media</em>,\" got accepted to #CHI2025, the premier conference for Human Computer Interactions",
+      "link": "https://lnkd.in/p/d5G7T46f"
+    },
+    {
+      "date": "Apr 2025",
+      "heading": "New Research Assistants Dilki and Dilaxshini join our lab.",
       "link": "/Team/"
     },
     {
       "date": "Dec 2024",
-      "heading": "Dr. Dilrukshi was awarded the prestigious Google Academic Research Award",
+      "heading": "Dr. Dilrukshi receives the prestigious Google Academic Research Award.",
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7251431450653175808/"
     }
   ]

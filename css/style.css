@@ -520,14 +520,12 @@ section.block.alt {
 }
 
 .pub-item .venue {
-  display: inline-block;
+  display: block;
   margin-top: 10px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  background: var(--bg-alt);
-  color: var(--navy);
-  padding: 4px 12px;
-  border-radius: 999px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--ink);
 }
 
 .pub-item .note {
@@ -1077,4 +1075,70 @@ body[data-page="team"] .page-banner {
   body[data-page="publications"],
   body[data-page="research"]) section.block {
   padding-top: 24px;
+}
+
+/* research projects carousel */
+.carousel {
+  position: relative;
+}
+
+.car-track {
+  display: flex;
+  gap: 26px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+}
+
+.car-track::-webkit-scrollbar {
+  display: none;
+}
+
+.car-track .card {
+  flex: 0 0 calc((100% - 78px) / 3.4);
+  min-width: 260px;
+  scroll-snap-align: start;
+}
+
+.car-track .card h3,
+.car-track .card .meta {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.car-btn {
+  position: absolute;
+  top: 80px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.car-btn:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.car-btn.prev {
+  left: -18px;
+}
+
+.car-btn.next {
+  right: -18px;
+}
+
+@media (max-width: 720px) {
+  .car-btn {
+    display: none;
+  }
 }

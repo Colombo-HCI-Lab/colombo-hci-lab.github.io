@@ -110,22 +110,39 @@ async function renderHome() {
   if (banner && data.bannerDescription)
     banner.textContent = data.bannerDescription;
 
-  const projects = document.getElementById("projectsGrid");
-  if (projects) {
-    projects.innerHTML = data.projects
-      .map(
-        (p) => `
+    const projects = document.getElementById("projectsGrid");
+    if (projects) {
+      const pj = await loadJSON("/data/project.json");
+      projects.innerHTML = [...pj.projects]
+        .reverse()
+        .map((p) => {
+          const title = p.shortName || p.name;
+          const link =
+            "/Research/#" +
+            (p.id || p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-"));
+          return `
       <article class="card">
-        <img class="thumb" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" />
+        <img class="thumb" src="${esc(p.image)}" alt="${esc(title)}" loading="lazy" />
         <div class="card-body">
-          <h3><a href="${esc(p.link)}">${esc(p.title)}</a></h3>
-          <p class="meta">${esc(p.researchers)}</p>
-          <a class="card-link" href="${esc(p.link)}">Learn more &rarr;</a>
+          <h3><a href="${esc(link)}">${esc(title)}</a></h3>
+          <p class="meta">${p.researchers.map(esc).join(", ")}</p>
+          <a class="card-link" href="${esc(link)}">Learn more &rarr;</a>
         </div>
-      </article>`,
-      )
-      .join("");
-  }
+      </article>`;
+        })
+        .join("");
+      const step = () => projects.clientWidth * 0.8;
+      document
+        .querySelector(".car-btn.prev")
+        ?.addEventListener("click", () =>
+          projects.scrollBy({ left: -step(), behavior: "smooth" }),
+        );
+      document
+        .querySelector(".car-btn.next")
+        ?.addEventListener("click", () =>
+          projects.scrollBy({ left: step(), behavior: "smooth" }),
+        );
+    }
 
   const news = document.getElementById("newsList");
   if (news) {
@@ -134,8 +151,7 @@ async function renderHome() {
         (n) => `
       <li class="news-item">
         <span class="news-date">${esc(n.date)}</span>
-        <h3>${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}>${esc(n.heading)}</a>` : esc(n.heading)}</h3>
-      </li>`,
+<h3>${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}>${n.heading.replace(/<em>(.*?)<\/em>/g, "<em>$1</em>")}</a>` : n.heading.replace(/<em>(.*?)<\/em>/g, "<em>$1</em>")}</h3>      </li>`,
       )
       .join("");
   }
