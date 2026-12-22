@@ -25,6 +25,7 @@
     {
       "name": "Oshan Mudannayake",
       "role": "Research Assistant",
+
       "photo": "/images/oshan.jpg",
       "linkedin": "https://www.linkedin.com/in/ivantha/",
       "email": "mailto:oshan.ivantha@gmail.com",
@@ -48,7 +49,7 @@
     },
     {
       "name": "Irumi Abeywickrama",
-      "role": "Research IntAssistant",
+      "role": "Research Assistant",
       "photo": "/images/Irumi.jpeg",
       "linkedin": "https://www.linkedin.com/in/irumi-abeywickrama-44045025b/",
       "email": "mailto:abeywickramairumi@gmail.com",
@@ -66,18 +67,18 @@
       "name": "Geemal Fernando",
       "role": "Research Assistant",
       "photo": "/images/geemal.jpg",
-      "linkedin": "https://www.linkedin.com/in/ivantha/",
-      "email": "mailto:oshan.ivantha@gmail.com",
-      "github": "https://github.com/ivantha"
+      "linkedin": "https://www.linkedin.com/in/geemal-fernando-598588306/",
+      "email": "mailto:geemal1976@gmail.com",
+      "github": "https://github.com/geemalfernando"
     }
   ],
   "fourthYears": [
     {
-      "name": "Dulmini",
-      "photo": "/images/default.jpg",
-      "linkedin": "https://www.linkedin.com/in/samudi-perera",
-      "email": "mailto:samudiperera125@gmail.com",
-      "github": "https://github.com/samudiperera09"
+      "name": "Kasunshya Pabodi Jayawardhana",
+      "photo": "/images/Kasunshya.jpeg",
+      "linkedin": "https://www.linkedin.com/in/kasunshya-jayawardhana-261ab6258/",
+      "email": "mailto:kasunshyapabodi2002@gmail.com",
+      "github": "https://github.com/Kasunshya"
     },
     {
       "name": "Likitha Chathubhashini",
@@ -94,14 +95,21 @@
       "github": "https://github.com/samudiperera09"
     },
     {
-      "name": "tharindi",
+      "name": "Tharindi",
       "photo": "/images/default.jpg",
       "linkedin": "https://www.linkedin.com/in/samudi-perera",
       "email": "mailto:samudiperera125@gmail.com",
       "github": "https://github.com/samudiperera09"
     },
     {
-      "name": "Kasunshya",
+      "name": "Dulmini",
+      "photo": "/images/default.jpg",
+      "linkedin": "https://www.linkedin.com/in/samudi-perera",
+      "email": "mailto:samudiperera125@gmail.com",
+      "github": "https://github.com/samudiperera09"
+    },
+    {
+      "name": "Eraji",
       "photo": "/images/default.jpg",
       "linkedin": "https://www.linkedin.com/in/samudi-perera",
       "email": "mailto:samudiperera125@gmail.com",

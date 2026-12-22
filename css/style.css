@@ -26,6 +26,64 @@
 html {
   scroll-behavior: smooth;
 }
+.nav-menu { list-style: none; display: flex; gap: 6px; align-items: center; }
+.nav-menu a {
+  display: block; padding: 8px 14px; border-radius: 999px;
+  color: var(--ink-soft); font-weight: 600; font-size: 0.95rem;
+}
+.nav-menu a:hover { background: var(--bg-alt); color: var(--navy); text-decoration: none; }
+.nav-menu a.active { background: var(--navy); color: #fff; }
+.hamburger { display: none; font-size: 26px; background: none; border: none; cursor: pointer; color: var(--navy); }
+
+/* ---------- Hero / banners ---------- */
+.hero {
+  background:
+    radial-gradient(1100px 500px at 85% -10%, rgba(15, 139, 141, 0.28), transparent 60%),
+    radial-gradient(800px 420px at -10% 110%, rgba(233, 185, 73, 0.22), transparent 55%),
+    linear-gradient(160deg, #12263f 0%, #1b3a5b 55%, #14504f 100%);
+  color: #fff; padding: 92px 0 84px;
+}
+.hero .container { max-width: 880px; }
+.hero .kicker {
+  display: inline-block; font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px;
+}
+.hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 18px; }
+.hero p { font-size: 1.13rem; color: rgba(255, 255, 255, 0.85); max-width: 46rem; }
+.hero .actions { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block; padding: 12px 26px; border-radius: 999px;
+  font-weight: 700; font-size: 0.95rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:hover { text-decoration: none; transform: translateY(-2px); }
+.btn-primary { background: var(--gold); color: #2a2208; }
+.btn-ghost { border: 1.5px solid rgba(255, 255, 255, 0.55); color: #fff; }
+
+.page-banner {
+  background: linear-gradient(150deg, #12263f, #1b3a5b 60%, #14504f);
+  color: #fff; padding: 64px 0 56px;
+}
+.page-banner h1 { font-size: clamp(1.7rem, 3.5vw, 2.5rem); letter-spacing: -0.02em; margin-bottom: 12px; }
+.page-banner p { color: rgba(255, 255, 255, 0.82); max-width: 46rem; }
+
+/* ---------- Sections ---------- */
+section.block { padding: 68px 0; }
+section.block.alt { background: var(--bg-alt); }
+.section-head { margin-bottom: 36px; }
+.section-head .kicker {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em;
+  text-transform: uppercase; color: var(--accent);
+}
+.section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.01em; margin-top: 4px; }
+.section-head p { color: var(--ink-soft); margin-top: 8px; max-width: 44rem; }
+
+/* ---------- Cards / grids ---------- */
+.grid { display: grid; gap: 26px; }
+.grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
 
 body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;

@@ -1,44 +1,51 @@
-# Colombo HCI Lab — Website
+# Colombo HCI Lab Website
 
-Website of the **Colombo HCI Lab**, University of Colombo School of Computing (UCSC).
-Live at **https://colombo-hci-lab.github.io**
+Website of the Colombo HCI Lab, University of Colombo School of Computing (UCSC).
+Live at https://colombo-hci-lab.github.io
 
-## How the site works
+## How it works
 
-Plain HTML + CSS + JS, no build step. All routine content lives in `data/*.json` —
-you rarely need to touch HTML:
+Plain HTML, CSS and JavaScript, with no build step. Most content lives in `data/*.json`.
 
-| File | Controls |
+| To change | Edit |
 |---|---|
-| `data/index.json` | Home page intro, research highlight cards, news items |
-| `data/project.json` | Research page project descriptions |
-| `data/publications.json` | Publications page entries |
-| `data/team.json` | Team page members and sections |
-| `data/contact.json` | Contact page intro |
+| News and Project cards | `data/index.json` |
+| Research page | `data/project.json` |
+| Publications | `data/publications.json` |
+| Team | `data/team.json` |
+| Contact page | `data/contact.json` |
+| Home page | `index.html` |
+| Menu and footer | `js/main.js` |
+| Colours and layout | `css/style.css` |
 
-`js/main.js` renders the shared header/footer and injects JSON content into each page.
-Styling is in `css/style.css`. Photos go in `images/`, paper PDFs in `publications/`.
+Photos and logos go in `images/`, and paper PDFs go in `publications/`.
 
-### Adding a news item
-Edit `data/index.json` and add an object at the **top** of the `news` array:
+## Common updates
+
+**News:** add to the top of the `news` list in `data/index.json`. Older items scroll inside the News box.
+
 ```json
-{ "date": "Jul 2026", "heading": "Something great happened", "link": "https://..." }
+{ "date": "Jul 2026", "heading": "Something great happened", "link": "https://..." },
 ```
 
-### Adding a team member
-Add their photo to `images/`, then add an entry to the matching array in `data/team.json`.
+**Team:** add the photo to `images/`, then add an entry to `data/team.json` under `currentmembers`, `fourthYears`, `volunteers`, `collaborators` or `pastmembers`. When someone leaves, move their entry to `pastmembers`. Use `/images/default.jpg` if there's no photo yet.
 
-### Adding a publication
-Add an entry to `data/publications.json` (newest year first). Put the PDF in `publications/` if you have rights to share it.
+**Publications:** add to the top of the list in `data/publications.json`, including `year`, `title`, `authors` and `venue`. The home page shows the first three. Add a `doi` or `pdf` link.
 
-## Previewing locally
-JSON is loaded with `fetch`, so open the site through a local server (not `file://`):
+## Preview locally
+
+Run this in the project folder (use `python3` on Mac or Linux):
+
 ```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000
+python -m http.server 8000
 ```
+
+Then open http://localhost:8000. Don't open the HTML files directly.
 
 ## Contributing
-1. `git clone https://github.com/Colombo-HCI-Lab/colombo-hci-lab.github.io.git`
-2. Create a branch: `git checkout -b your-name`
-3. Make changes, commit, push, and open a pull request.
+
+1. Get the latest code: `git checkout main` then `git pull`
+2. Create a branch: `git checkout -b your-name-change`
+3. Edit and preview.
+4. Commit and push: `git add -A`, `git commit -m "Describe change"`, `git push -u origin your-name-change`
+5. Open a pull request. Merging to `main` publishes the site.
