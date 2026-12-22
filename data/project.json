@@ -23,7 +23,7 @@
     },
     {
       "id": "topic-3",
-      "name": "Deepfake Literacy Intervention",
+      "name": "Deepfake.Help - A Deepfake Literacy Intervention for South Asia",
       "website": "https://deepfakehelp.org/",
       "description": "Educating the public to recognize and respond to deepfake media. Funded by a Google Academic Research Award, this project explores strategies for identifying AI-generated misinformation on social media and builds interventions that improve deepfake literacy across the Global South.",
       "progress": [
@@ -32,20 +32,22 @@
       "researchers": [
         "Dilrukshi Gamage",
         "Dilki Sewwandi",
-        "Oshan Ivantha"
+        "Oshan Ivantha",
+        "Yi-Chieh Lee"
       ],
       "image": "/images/project1.png"
     },
     {
       "id": "topic-2",
-      "name": "Provenance",
-      "description": "Educating the public to recognize and respond to deepfake media. Funded by a Google Academic Research Award, this project explores strategies for identifying AI-generated misinformation on social media and builds interventions that improve deepfake literacy across the Global South.",
+      "name": "Navigating the Synthetic Gaze",
+      "description": "A Microsoft Research collaborative project investigating how people across the Global South perceive, interpret, and interact with AI-generated content on social media. Through a qualitative study spanning Sri Lanka, India, Bangladesh, Nepal, and Pakistan, this research explores how people assess the authenticity and credibility of AI-generated media, make trust decisions, and engage with such content. It also examines how different AI-content provenance and disclosure mechanisms, including platform labels, provenance cards, and fact-checker badges, influence people's perceptions, trust, and sharing decisions.",
+      "progress": [ "Country representatives have run interviews with participants across sites",
+        "Workshop planned: representatives highlight transcripts, build country-level themes, and map them to the research questions"],
       "researchers": [
         "Dr. Dilrukshi Gamage",
-        "Dilki Sewwandi",
-        "Dilaxshini Dunstan"
+        "Irumi Theekshana"
       ],
-      "image": "/images/project1.png"
+      "image": "/images/provenance.jpeg"
     },
     {
       "id": "topic-1",

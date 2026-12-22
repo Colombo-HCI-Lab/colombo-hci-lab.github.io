@@ -397,7 +397,7 @@ section.block.alt {
 
 .project-row h3 {
   font-size: 1.25rem;
-  color: var(--navy);
+  color: var(--accent-dark);
   margin-bottom: 10px;
   line-height: 1.35;
 }
