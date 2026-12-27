@@ -20,7 +20,7 @@
     <section class="hero lab">
       <div class="container hero-split">
         <div style="text-align:center">
-          <img src="/images/logo-b-purple.svg" alt="Colombo HCI Lab logo"
+          <img src="/images/hci-lab-logo.svg" alt="Colombo HCI Lab logo"
             style="margin:0 auto; width:100%; max-width:480px">
           <p style="margin-top:14px; font-size:1.2rem; font-weight:700; color: #4b2178">
             Helping people trust wisely in the age of AI.
@@ -64,11 +64,8 @@
         <div class="section-head lined">
           <h2>Research Projects</h2>
         </div>
-        <div class="carousel">
-          <button class="car-btn prev" type="button" aria-label="Previous projects">&#8249;</button>
-          <div class="car-track" id="projectsGrid"></div>
-          <button class="car-btn next" type="button" aria-label="Next projects">&#8250;</button>
-        </div>
+        <div class="rail" id="projectRail"></div>
+        <div class="rail-dots" id="projectDots"></div>
       </div>
     </section>
 
@@ -94,6 +91,44 @@
           </div>
         </li>`).join("");
     });
+    document.addEventListener("DOMContentLoaded", async () => {
+        const rail = document.getElementById("projectRail");
+        const dotsBox = document.getElementById("projectDots");
+        const data = await loadJSON("/data/project.json");
+
+        rail.innerHTML = [...data.projects].reverse().map((p) => {
+          const id = p.id || p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+          const link = `/Research/#${id}`;
+          return `
+      <article class="rail-card">
+        <a class="rail-img" href="${esc(link)}"><img src="${esc(p.cardImage || p.image)}" alt="" loading="lazy" /></a>
+        <h3><a href="${esc(link)}">${esc(p.name)}</a></h3>
+        <p>${p.researchers.map(esc).join(", ")}</p>
+      </article>`;
+        }).join("");
+
+        let dots = [];
+        const mark = () => {
+          const max = rail.scrollWidth - rail.clientWidth;
+          const i = max > 0 ? Math.round((rail.scrollLeft / max) * (dots.length - 1)) : 0;
+          dots.forEach((d, j) => d.classList.toggle("active", j === i));
+        };
+        const build = () => {
+          const n = Math.max(1, Math.ceil(rail.scrollWidth / rail.clientWidth - 0.05));
+          dotsBox.innerHTML = n > 1
+            ? Array.from({ length: n }, (_, i) => `<button type="button" aria-label="Show projects page ${i + 1}"></button>`).join("")
+            : "";
+          dots = [...dotsBox.children];
+          dots.forEach((d, i) => d.addEventListener("click", () => {
+            const max = rail.scrollWidth - rail.clientWidth;
+            rail.scrollTo({ left: (max * i) / (n - 1), behavior: "smooth" });
+          }));
+          mark();
+        };
+        rail.addEventListener("scroll", mark, { passive: true });
+        window.addEventListener("resize", build);
+        build();
+      });
   </script>
 </body>
 

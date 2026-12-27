@@ -1142,3 +1142,93 @@ body[data-page="team"] .page-banner {
     display: none;
   }
 }
+
+/* homepage projects rail (MIT-style) */
+.rail {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.rail::-webkit-scrollbar {
+  display: none;
+}
+
+.rail-card {
+  flex: 0 0 calc((100% - 72px) / 3.4);
+  min-width: 240px;
+  scroll-snap-align: start;
+}
+
+.rail-img {
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #eee;
+}
+
+.rail-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.rail-card:hover .rail-img img {
+  transform: scale(1.04);
+}
+
+.rail-card h3 {
+  font-size: 1.1rem;
+  line-height: 1.3;
+  margin-top: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rail-card h3 a {
+  color: var(--ink);
+}
+
+.rail-card p {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  margin-top: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rail-dots {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.rail-dots button {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 0;
+  background: #cfc7da;
+  cursor: pointer;
+}
+
+.rail-dots button.active {
+  background: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+
+@media (max-width: 720px) {
+  .rail-card {
+    flex-basis: 78%;
+  }
+}
