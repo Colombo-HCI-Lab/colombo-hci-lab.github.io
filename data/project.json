@@ -22,6 +22,25 @@
       "image": "/images/project2.jpeg"
     },
     {
+      "id": "topic-2",
+      "name": "Fool Me Not",
+      "Tool": "https://fool-me-not-pilot.vercel.app/",
+      "description": "Most deepfake tools tell people what is fake, but not how to judge for themselves. Fool Me Not is a conversational tutor that uses guided questions to help people examine images, explain their reasoning and calibrate their trust. We are studying whether this helps people spot deepfakes they have never seen before.",
+      "progress": [
+        "Working prototype of the guided-inquiry tutor built",
+        "Pilot study conducted with 36 participants",
+        "Compared Fool Me Not with a static AI explanation tool and an explainer video, using tests before and after"
+      ],
+      "researchers": [
+        "Uma Piyumini",
+        "Tharindi Wijayasiri",
+        "Kasunshya Pabodi",
+        "Isuru Nanayakkara",
+        "Dilrukshi Gamage"
+      ],
+      "image": "/images/fool-me-not.png"
+    },
+    {
       "id": "topic-3",
       "name": "Deepfake.Help - A Deepfake Literacy Intervention for South Asia",
       "website": "https://deepfakehelp.org/",
@@ -35,7 +54,7 @@
         "Oshan Ivantha",
         "Yi-Chieh Lee"
       ],
-      "image": "/images/project1.png"
+      "image": "/images/deepfakeliteracy.png"
     },
     {
       "id": "topic-2",
